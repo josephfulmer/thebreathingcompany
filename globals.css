@@ -1,0 +1,52 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --font-display: 'Fraunces', serif;
+  --font-body: 'Archivo', sans-serif;
+}
+
+.prose-breath {
+  max-width: 62ch;
+}
+.prose-breath p {
+  margin-bottom: 1.6em;
+  line-height: 1.8;
+  color: #211F1A;
+}
+.prose-breath h2 {
+  font-family: var(--font-display);
+  font-weight: 400;
+  font-size: 1.4rem;
+  margin-top: 2.75em;
+  margin-bottom: 0.75em;
+}
+.prose-breath h3 {
+  font-family: var(--font-display);
+  font-weight: 400;
+  font-size: 1.15rem;
+  margin-top: 2.25em;
+  margin-bottom: 0.5em;
+}
+.prose-breath a {
+  color: #4B5842;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  text-decoration-color: #C7B89C;
+}
+.prose-breath ul,
+.prose-breath ol {
+  margin-bottom: 1.6em;
+  padding-left: 1.4em;
+}
+.prose-breath li {
+  margin-bottom: 0.5em;
+  line-height: 1.75;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-breathe {
+    animation: none !important;
+  }
+}
