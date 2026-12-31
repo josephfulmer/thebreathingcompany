@@ -30,7 +30,7 @@ offers.forEach((offer) => {
     <p class="offer-description">${offer.description}</p>
     <p class="offer-price">${offer.price}</p>
     <a class="button" href="${offer.paymentLink}" target="_blank" rel="noopener">
-      Book / Pay
+      Book 
     </a>
   `;
 
