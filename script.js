@@ -13,8 +13,8 @@ const offers = [
   },
   {
     name: "Channeled Reading",
-    description: "A personalized reading delivered to you as a voice recording.",
-    price: "$50",
+    description: "A personalized reading delivered to you as a 5-20 minute voice recording.",
+    price: "$5",
     paymentLink: "PASTE_STRIPE_LINK_HERE"
   }
 ];
