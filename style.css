@@ -61,7 +61,7 @@ header {
     rgba(5, 5, 5, 0.15),
     rgba(5, 5, 5, 0.40)
   ),
-  url("background.webp");
+  url("background.png");
 
   background-size: cover;
   background-position: center;
