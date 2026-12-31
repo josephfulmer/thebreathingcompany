@@ -1,0 +1,166 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: #f4f3ed;
+  color: #203b3d;
+  font-family: Georgia, serif;
+  line-height: 1.6;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 24px 8%;
+}
+
+.logo {
+  color: #203b3d;
+  text-decoration: none;
+  font-family: Arial, sans-serif;
+  font-size: 13px;
+  letter-spacing: 2px;
+}
+
+.nav-link {
+  color: #203b3d;
+  text-decoration: none;
+  font-family: Arial, sans-serif;
+  font-size: 13px;
+}
+
+.hero {
+  min-height: 520px;
+  padding: 120px 10%;
+  background: linear-gradient(135deg, #d9e5df, #a9c5c0);
+}
+
+.eyebrow {
+  font-family: Arial, sans-serif;
+  font-size: 11px;
+  letter-spacing: 3px;
+  margin-bottom: 20px;
+}
+
+h1 {
+  font-size: clamp(55px, 9vw, 105px);
+  font-weight: normal;
+  line-height: 1.05;
+  margin-bottom: 25px;
+}
+
+h2 {
+  font-size: 42px;
+  font-weight: normal;
+  margin-bottom: 18px;
+}
+
+.intro {
+  max-width: 430px;
+  font-size: 18px;
+  margin-bottom: 30px;
+}
+
+.button {
+  display: inline-block;
+  background: #244b4b;
+  color: white;
+  padding: 13px 24px;
+  text-decoration: none;
+  font-family: Arial, sans-serif;
+  font-size: 13px;
+  border-radius: 2px;
+}
+
+.button:hover {
+  background: #376565;
+}
+
+.about,
+.offers,
+.contact {
+  padding: 90px 10%;
+}
+
+.about {
+  max-width: 850px;
+}
+
+.about p:last-child,
+.section-intro {
+  max-width: 550px;
+  color: #647575;
+}
+
+.offers {
+  background: #e9ede7;
+}
+
+.offer-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 22px;
+  margin-top: 35px;
+}
+
+.offer-card {
+  background: #f8f8f3;
+  padding: 30px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.offer-card h3 {
+  font-size: 25px;
+  font-weight: normal;
+  margin-bottom: 10px;
+}
+
+.offer-description {
+  color: #647575;
+  margin-bottom: 20px;
+}
+
+.offer-price {
+  font-family: Arial, sans-serif;
+  font-size: 20px;
+  margin-top: auto;
+  margin-bottom: 20px;
+}
+
+.contact {
+  text-align: center;
+}
+
+footer {
+  padding: 25px;
+  text-align: center;
+  font-family: Arial, sans-serif;
+  font-size: 12px;
+  color: #647575;
+}
+
+@media (max-width: 600px) {
+  header {
+    padding: 20px 6%;
+  }
+
+  .hero {
+    padding: 100px 7%;
+  }
+
+  .about,
+  .offers,
+  .contact {
+    padding: 70px 7%;
+  }
+}
