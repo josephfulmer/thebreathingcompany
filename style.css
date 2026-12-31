@@ -1,3 +1,4 @@
+
 * {
   box-sizing: border-box;
   margin: 0;
@@ -27,27 +28,29 @@ body {
   line-height: 1.6;
 }
 
+/* HEADER */
+
 header {
   display: flex;
   justify-content: space-between;
   align-items: center;
   padding: 24px 8%;
+  background: transparent;
+}
+
+.logo,
+.nav-link {
+  color: #ffffff;
+  text-decoration: none;
+  font-family: Arial, sans-serif;
+  font-size: 13px;
 }
 
 .logo {
-  color: #203b3d;
-  text-decoration: none;
-  font-family: Arial, sans-serif;
-  font-size: 13px;
   letter-spacing: 2px;
 }
 
-.nav-link {
-  color: #203b3d;
-  text-decoration: none;
-  font-family: Arial, sans-serif;
-  font-size: 13px;
-}
+/* HERO */
 
 .hero {
   min-height: 85vh;
@@ -55,18 +58,7 @@ header {
   display: flex;
   flex-direction: column;
   justify-content: center;
-
-  background-image:
-  linear-gradient(
-    rgba(5, 5, 5, 0.15),
-    rgba(5, 5, 5, 0.40)
-  ),
-  url("background.png");
-
-  background-size: cover;
-  background-position: center;
-  background-repeat: no-repeat;
-
+  background: transparent;
   color: #ffffff;
 }
 
@@ -79,6 +71,8 @@ header {
   background: #d5b98c;
   color: #172b2b;
 }
+
+/* TYPOGRAPHY */
 
 .eyebrow {
   font-family: Arial, sans-serif;
@@ -106,6 +100,8 @@ h2 {
   margin-bottom: 30px;
 }
 
+/* BUTTONS */
+
 .button {
   display: inline-block;
   background: #244b4b;
@@ -115,16 +111,21 @@ h2 {
   font-family: Arial, sans-serif;
   font-size: 13px;
   border-radius: 2px;
+  transition: background 0.2s ease;
 }
 
 .button:hover {
   background: #376565;
 }
 
+/* ABOUT, OFFERS AND CONTACT */
+
 .about,
 .offers,
 .contact {
   padding: 90px 10%;
+  background: transparent;
+  color: #ffffff;
 }
 
 .about {
@@ -134,11 +135,13 @@ h2 {
 .about p:last-child,
 .section-intro {
   max-width: 550px;
-  color: #647575;
+  color: rgba(255, 255, 255, 0.85);
 }
 
+/* OFFER CARDS */
+
 .offers {
-  background: #e9ede7;
+  background: transparent;
 }
 
 .offer-grid {
@@ -152,6 +155,9 @@ h2 {
   background: rgba(245, 245, 230, 0.90);
   color: #243b1d;
   padding: 30px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
 }
 
 .offer-card h3 {
@@ -172,17 +178,24 @@ h2 {
   margin-bottom: 20px;
 }
 
+/* CONTACT */
+
 .contact {
   text-align: center;
 }
+
+/* FOOTER */
 
 footer {
   padding: 25px;
   text-align: center;
   font-family: Arial, sans-serif;
   font-size: 12px;
-  color: #647575;
+  color: rgba(255, 255, 255, 0.75);
+  background: transparent;
 }
+
+/* MOBILE */
 
 @media (max-width: 600px) {
   header {
@@ -198,4 +211,9 @@ footer {
   .contact {
     padding: 70px 7%;
   }
+
+  h2 {
+    font-size: 34px;
+  }
 }
+
