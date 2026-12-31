@@ -3,7 +3,7 @@ const offers = [
     name: "1-on-1 Coaching Call",
     description: "An hour-long private session focused on your personal growth and development.",
     price: "$50",
-    paymentLink: "PASTE_STRIPE_LINK_HERE"
+    paymentLink: "https://buy.stripe.com/dRm7sL4v406C8OJem14ZG02"
   },
   {
     name: "Live Christ-Centered Masculinity Workshop",
