@@ -1,14 +1,14 @@
 const offers = [
   {
     name: "1-on-1 Coaching Call",
-    description: "A private session focused on your personal growth and development.",
-    price: "$100",
+    description: "An hour-long private session focused on your personal growth and development.",
+    price: "$50",
     paymentLink: "PASTE_STRIPE_LINK_HERE"
   },
   {
     name: "Live Christ-Centered Masculinity Workshop",
-    description: "Join a guided group experience for learning, exploration, and connection.",
-    price: "$350",
+    description: "Join a month-long, guided group experience for learning how to embody a christ-centered vision of manhood, exploration of anti-life programans around being a man, and connection with other men of God. Beginning the first of every month. ",
+    price: "$750",
     paymentLink: "PASTE_STRIPE_LINK_HERE"
   },
   {
