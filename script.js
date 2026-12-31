@@ -1,0 +1,38 @@
+const offers = [
+  {
+    name: "1-on-1 Coaching Call",
+    description: "A private session focused on your personal growth and development.",
+    price: "$75",
+    paymentLink: "PASTE_STRIPE_LINK_HERE"
+  },
+  {
+    name: "Live Workshop",
+    description: "Join a guided group experience for learning, exploration, and connection.",
+    price: "$35",
+    paymentLink: "PASTE_STRIPE_LINK_HERE"
+  },
+  {
+    name: "Channeled Reading",
+    description: "A personalized reading delivered to you as a voice recording.",
+    price: "$50",
+    paymentLink: "PASTE_STRIPE_LINK_HERE"
+  }
+];
+
+const offerList = document.getElementById("offer-list");
+
+offers.forEach((offer) => {
+  const card = document.createElement("div");
+  card.className = "offer-card";
+
+  card.innerHTML = `
+    <h3>${offer.name}</h3>
+    <p class="offer-description">${offer.description}</p>
+    <p class="offer-price">${offer.price}</p>
+    <a class="button" href="${offer.paymentLink}" target="_blank" rel="noopener">
+      Book / Pay
+    </a>
+  `;
+
+  offerList.appendChild(card);
+});
