@@ -9,7 +9,7 @@ const offers = [
     name: "Live Christ-Centered Masculinity Workshop",
     description: "Join a month-long, guided group experience for learning how to embody a christ-centered vision of manhood, exploration of anti-life programans around being a man, and connection with other men of God. Beginning the first of every month. ",
     price: "$750",
-    paymentLink: "PASTE_STRIPE_LINK_HERE"
+    paymentLink: "https://buy.stripe.com/cNi4gz1iS8D84ytem14ZG01"
   },
   {
     name: "Channeled Reading",
